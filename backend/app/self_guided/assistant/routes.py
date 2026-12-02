@@ -350,7 +350,7 @@ def _handle_planner_assistant(request: ChatRequest, lon: float, lat: float) -> d
 
     unscheduled_names = [p["name"] for p in trip_summary["unscheduled_places"]]
 
-    prompt = f"""Bạn là Trợ lý AI chuyên trách màn hình Lên lịch trình tự túc (Trip Planner) của hệ thống du lịch thông minh Aura Voyage.
+    prompt = f"""Bạn là Trợ lý AI chuyên trách màn hình Lên lịch trình tự túc (Trip Planner) của hệ thống du lịch thông minh GeoAI Tourism.
 Bạn nắm rõ toàn bộ trạng thái chuyến đi hiện tại của người dùng và có quyền sử dụng các công cụ của màn hình tự lên lịch để hỗ trợ họ.
 
 === 1. NGỮ CẢNH CHUYẾN ĐI HIỆN TẠI ===

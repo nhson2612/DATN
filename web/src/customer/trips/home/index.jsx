@@ -219,7 +219,7 @@ export default function Home({ user, onNeedAuth, onLogout }) {
             <div className="sky-hero__visual">
               <img
                 src="/images/travel_hero.jpg"
-                alt="Du lịch biển Việt Nam Aura Voyage"
+                alt="Du lịch biển Việt Nam GeoAI Tourism"
                 className="sky-hero__plane-img"
               />
             </div>
@@ -269,7 +269,7 @@ export default function Home({ user, onNeedAuth, onLogout }) {
           <div className="sky-popular__header">
             <div>
               <h2 className="sky-popular__title">Điểm Đến Thịnh Hành</h2>
-              <p className="sky-popular__subtitle">Trải Nghiệm Những Vùng Đất Tuyệt Mỹ Cùng Aura Voyage</p>
+              <p className="sky-popular__subtitle">Trải Nghiệm Những Vùng Đất Tuyệt Mỹ Cùng GeoAI Tourism</p>
             </div>
 
             <div className="sky-popular__controls">

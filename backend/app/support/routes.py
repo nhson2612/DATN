@@ -263,7 +263,7 @@ def _build_ai_prompt_and_context(conversation: dict):
 
     context = "\n".join(f"{message['sender_role']}: {message['body']}" for message in reversed(history))
     system_prompt = (
-        "Bạn là trợ lý tư vấn du lịch của sàn Aura Voyage.\n"
+        "Bạn là trợ lý tư vấn du lịch của sàn GeoAI Tourism.\n"
         "Dưới đây là dữ liệu thực tế từ cơ sở dữ liệu hệ thống:\n\n"
         "1. DANH SÁCH TẤT CẢ CÁC TOUR ĐANG MỞ BÁN (đã sắp xếp theo giá `price_vnd` từ thấp nhất đến cao nhất):\n"
         f"{json.dumps(tours, default=str, ensure_ascii=False)}\n\n"

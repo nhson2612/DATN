@@ -788,7 +788,7 @@ export default function AccountPage({ user, onLogout, onNeedAuth }) {
                     <div className="voyage-acc-help-text">
                       <h4 className="voyage-acc-help-title">Bạn cần hỗ trợ thêm?</h4>
                       <p className="voyage-acc-help-desc">
-                        Tổng đài chăm sóc khách hàng Aura Voyage 24/7 luôn sẵn sàng hỗ trợ lịch trình và thanh toán.
+                        Tổng đài chăm sóc khách hàng GeoAI Tourism 24/7 luôn sẵn sàng hỗ trợ lịch trình và thanh toán.
                       </p>
                     </div>
                     <a
@@ -1006,7 +1006,7 @@ export default function AccountPage({ user, onLogout, onNeedAuth }) {
                       <h3>Không tìm thấy đơn đặt tour nào</h3>
                       <p>
                         {bookingFilter === "all"
-                          ? "Bạn chưa có đơn đặt tour nào. Khám phá các hành trình trọn gói được thiết kế riêng bởi Aura Voyage."
+                          ? "Bạn chưa có đơn đặt tour nào. Khám phá các hành trình trọn gói được thiết kế riêng bởi GeoAI Tourism."
                           : "Không có đơn tour nào ở trạng thái lọc này."}
                       </p>
                       <Link to="/tour" className="voyage-acc-btn-primary" style={{ marginTop: "14px" }}>
@@ -1175,7 +1175,7 @@ export default function AccountPage({ user, onLogout, onNeedAuth }) {
                     <div className="voyage-acc-empty">
                       <h3>Chưa có lịch trình nào được lưu</h3>
                       <p>
-                        Hãy để Trợ lý AI Aura Voyage tạo lộ trình di chuyển tối ưu và gợi ý các điểm đến hấp dẫn cho bạn.
+                        Hãy để Trợ lý AI GeoAI Tourism tạo lộ trình di chuyển tối ưu và gợi ý các điểm đến hấp dẫn cho bạn.
                       </p>
                       <Link to="/trips" className="voyage-acc-btn-primary" style={{ marginTop: "14px" }}>
                         Bắt đầu lên lịch trình →

@@ -85,7 +85,7 @@ export default function TourDetail({ user, onNeedAuth, onLogout }) {
               : apiTour.transportation || "Xe du lịch đời mới",
             rating: apiTour.rating || 4.9,
             reviews_count: apiTour.reviews_count || 128,
-            operator_name: apiTour.operator_name || "Aura Voyage Partner",
+            operator_name: apiTour.operator_name || "GeoAI Tourism Partner",
           };
 
           setTour(normalizedTour);
@@ -460,7 +460,7 @@ export default function TourDetail({ user, onNeedAuth, onLogout }) {
                   <p className="tour-full-desc">{tour.description}</p>
                 )}
 
-                {/* Dải Sky-Gradient đặc trưng của Aura Voyage (không dùng card lồng card hay ô vuông icon) */}
+                {/* Dải Sky-Gradient đặc trưng của GeoAI Tourism (không dùng card lồng card hay ô vuông icon) */}
                 <div className="overview-sky-banner">
                   <div className="sky-banner-item">
                     <span className="sky-banner-label">✦ TIÊU CHUẨN LỊCH TRÌNH</span>
@@ -806,7 +806,7 @@ export default function TourDetail({ user, onNeedAuth, onLogout }) {
                       <span className="comment-stars">★★★★★</span>
                     </div>
                     <p className="comment-content">
-                      “Tour giá hợp lý, trọn gói đúng như mô tả không bị phát sinh chi phí. Khách sạn trung tâm tiện đi dạo buổi tối. Chắc chắn sẽ quay lại với Aura Voyage!”
+                      “Tour giá hợp lý, trọn gói đúng như mô tả không bị phát sinh chi phí. Khách sạn trung tâm tiện đi dạo buổi tối. Chắc chắn sẽ quay lại với GeoAI Tourism!”
                     </p>
                   </div>
                 </div>

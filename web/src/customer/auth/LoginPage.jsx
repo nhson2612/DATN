@@ -153,7 +153,7 @@ export default function LoginPage({ _user, onSuccess, initialMode }) {
           {/* Lớp overlay hiệu ứng chuyển giao */}
           <div className="voyage-login-transition-curtain" aria-hidden="true">
             <div className="voyage-login-transition-pulse">
-              <span className="voyage-login-transition-brand">Aura Voyage</span>
+              <span className="voyage-login-transition-brand">GeoAI Tourism</span>
             </div>
           </div>
           <header className="voyage-login-nav">
@@ -161,7 +161,7 @@ export default function LoginPage({ _user, onSuccess, initialMode }) {
               <svg style={{ width: "20px", height: "20px" }} fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 10.5c-1.93 0-3.5-1.57-3.5-3.5S10.07 5.5 12 5.5s3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z" />
               </svg>
-              <span>Aura Voyage</span>
+              <span>GeoAI Tourism</span>
             </Link>
 
             <nav className="voyage-login-nav-links" aria-label="Điều hướng chính">

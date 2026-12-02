@@ -161,7 +161,7 @@ function AppContent({ user, setUser, moAuth, setMoAuth, dangXuat, canDangNhap })
         {!isHome && !isPlanner && !isTours && !isTourDetail && !isMyBookings && !isTrips && !isLogin && !isAccount && !isPlaceDetail && !isDestination && (
           <footer className="border-t border-zinc-200 dark:border-zinc-800 mt-16">
             <div className="max-w-6xl mx-auto px-4 py-8 text-sm text-zinc-500">
-              <p className="font-semibold text-zinc-700 mb-1">Aura Voyage · Khoá luận tốt nghiệp</p>
+              <p className="font-semibold text-zinc-700 mb-1">GeoAI Tourism · Khoá luận tốt nghiệp</p>
               <p>Dữ liệu địa điểm: Overture Maps · Mạng đường: OpenStreetMap · Ảnh: Wikimedia Commons</p>
             </div>
           </footer>

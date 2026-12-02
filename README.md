@@ -1,4 +1,4 @@
-# Aura Voyage — Hệ thống Website Du lịch Thông minh Tích hợp GIS & Trí tuệ Nhân tạo (AI)
+# GeoAI Tourism — Hệ thống Website Du lịch Thông minh Tích hợp GIS & Trí tuệ Nhân tạo (AI)
 
 > **Đồ án / Khóa luận Tốt nghiệp** — Hệ thống hoạch định lịch trình du lịch tự túc trên bản đồ số GIS kết hợp nền tảng đặt Tour trọn gói, điều hành Tour và Trợ lý AI ngữ cảnh theo thời gian thực.  
 > **Phạm vi dữ liệu không gian**: Toàn lãnh thổ Việt Nam (`gis_vietnam`).
@@ -21,7 +21,7 @@
 
 ## 1. Tổng quan hệ thống
 
-**Aura Voyage** giải quyết đồng thời hai nhu cầu cốt lõi của du khách hiện đại trên cùng một nền tảng thống nhất:
+**GeoAI Tourism** giải quyết đồng thời hai nhu cầu cốt lõi của du khách hiện đại trên cùng một nền tảng thống nhất:
 
 1. **Du lịch tự túc thông minh (`Self-Guided Trip Planner`)**:
    - Lập kế hoạch chuyến đi nhiều ngày trực quan theo phong cách Wanderlog kết hợp bản đồ tương tác **MapLibre GL**.

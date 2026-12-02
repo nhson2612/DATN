@@ -113,12 +113,12 @@ export default function OperatorPage({ user, onLogout, onNeedAuth }) {
               style={{ width: "22px", height: "22px", color: "#0f172a", flexShrink: 0 }}
               fill="currentColor"
               viewBox="0 0 24 24"
-              aria-label="Aura Voyage"
+              aria-label="GeoAI Tourism"
             >
               <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 10.5c-1.93 0-3.5-1.57-3.5-3.5S10.07 5.5 12 5.5s3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z" />
             </svg>
             <div style={{ display: "flex", flexDirection: "column" }}>
-              <span className="op-shell__brand-name" style={{ fontSize: "16px", fontWeight: "800", color: "#0f172a", lineHeight: "1.2" }}>Aura Voyage</span>
+              <span className="op-shell__brand-name" style={{ fontSize: "16px", fontWeight: "800", color: "#0f172a", lineHeight: "1.2" }}>GeoAI Tourism</span>
               <span className="op-shell__brand-role" style={{ fontSize: "11px", color: "#64748b" }}>Nhà điều hành</span>
             </div>
           </div>

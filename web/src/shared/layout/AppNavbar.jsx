@@ -3,7 +3,7 @@ import "./AppNavbar.css";
 
 export function BrandLogo({ className = "", textClassName = "", iconClassName = "" }) {
   return (
-    <Link to="/" className={`app-brand ${className}`} aria-label="Aura Voyage">
+    <Link to="/" className={`app-brand ${className}`} aria-label="GeoAI Tourism">
       <svg
         className={`app-brand__icon ${iconClassName}`}
         fill="currentColor"
@@ -11,7 +11,7 @@ export function BrandLogo({ className = "", textClassName = "", iconClassName = 
       >
         <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 10.5c-1.93 0-3.5-1.57-3.5-3.5S10.07 5.5 12 5.5s3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z" />
       </svg>
-      <span className={`app-brand__name ${textClassName}`}>Aura Voyage</span>
+      <span className={`app-brand__name ${textClassName}`}>GeoAI Tourism</span>
     </Link>
   );
 }

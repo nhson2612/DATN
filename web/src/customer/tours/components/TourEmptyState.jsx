@@ -169,7 +169,7 @@ export default function TourEmptyState({
       <div className="empty-mascot-container">
         <img
           src="/images/aura-mascot.png"
-          alt="Linh vật du lịch Aura Voyage"
+          alt="Linh vật du lịch GeoAI Tourism"
           className="empty-mascot-img"
           onError={(e) => {
             e.currentTarget.style.display = "none";
